@@ -1,0 +1,1 @@
+{"version":"1","updated_at":"2026-12-19T17:40:25Z","timezone":"Asia/Ho_Chi_Minh","dates":["2026-12-20","2026-12-21","2026-12-22","2026-12-23"],"stats":{"total_channels":281,"total_programmes":12080},"endpoints":{"channels":"/v1/channels.json","channel_schedule":"/v1/channels/{slug}.json","date_schedule":"/v1/dates/{date}.json","today_schedule":"/v1/dates/today.json"}}
